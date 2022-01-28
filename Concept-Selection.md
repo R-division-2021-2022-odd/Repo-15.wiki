@@ -17,19 +17,25 @@
 * Aesthetic(++):-due to unique body design
 * cost(+):-not much expensive(screen) parts used
 * Use of standard parts(motors,sensors)(+):-both motors and sensors used
-## Idea 2
+* safety(-):-a large moving body is used which engages more wire utilization.
+## Idea 3
 * Ease to use(+):-simple body,controller on screen which makes it easier to play
 * Aesthetic(+):-due to unique body design
 * cost(--):-not  expensive(screen) parts used for controlling
 * Use of standard parts(motors,sensors)(+):-both motors and sensors used
-## Idea 3
+* safety(0):-same as datum
+
+## Idea 4
 * Ease to use(--):-controllers are situated on either sides of the model,which enables the fast operation
 * Aesthetic(+):-due to unique body design
 * cost(++):-no  expensive(screen,motors) parts used
 * Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
-## Idea 4
+* safety(++):-as there is no circuits used
+## Idea 5
 * Ease to use(+):-easy and simple moving body part used
 * Aesthetic(+):-due to unique body design
 * cost(+):-no  expensive(screen,) parts used
 * Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
+* safety(0):-same as datum
+### Entertainment factor of all the ideas are as same as datum because there is only change of the moving part in all the idea and the controlling part and the main objective of fun reamains the same.
  
