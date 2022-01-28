@@ -6,10 +6,10 @@
 |3|Cost|5|DATUM|+|--|++|+|
 |4|Safety|3|DATUM|-|0|++|0|
 |5|Use of standard parts(motors,sensors)|6|DATUM|+|+|-|-|
-|6|Entertaining|2|DATUM|0|++|0|0|
-|+ Total||||25|26|23|21|
+|6|Entertaining|10|DATUM|0|0|0|0|
+|+ Total||||25|24|23|21|
 |- Total||||-12|-10|-24|-6|
-|Grand Total||||13|16|-1|15|
+|Grand Total||||13|14|-1|15|
 
 # Justification of evaluation
 ## Idea 2
@@ -32,3 +32,4 @@
 * Aesthetic(+):-due to unique body design
 * cost(+):-no  expensive(screen,) parts used
 * Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
+ 
