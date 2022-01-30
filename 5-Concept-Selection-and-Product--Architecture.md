@@ -1,4 +1,4 @@
-# 5.1 PUGH CHART
+# PUGH CHART
 |s.no|objective|Weightage|Idea 1|Idea 2|Idea 3|Idea 4|Idea 5|
 |----|---------|---------|------|------|------|------|------|
 |1|Ease to use|9|DATUM|-|+|--|+|
@@ -11,7 +11,7 @@
 |- Total||||-12|-10|-24|-6|
 |Grand Total||||13|14|-1|15|
 
-# Justification of evaluation
+# 5.1 Justification of evaluation
 ## Idea 2
 * Ease to use(-):-due to heavy/big moving part
 * Aesthetic(++):-due to unique body design
@@ -40,3 +40,10 @@
 
 **Entertainment factor of all the ideas are as same as datum because there is only change of the moving part in all the idea and the controlling part and the main objective of fun reamains the same.**
  
+## 5.2 Selected design
+
+## 5.3 Product Architecture
+
+## 5.4 Function Cluster
+
+## 5.5 Interaction between subsystems
