@@ -41,7 +41,7 @@
 **Entertainment factor of all the ideas are as same as datum because there is only change of the moving part in all the idea and the controlling part and the main objective of fun reamains the same.**
  
 ## 5.2 Selected design
-
+![design5](https://user-images.githubusercontent.com/97287202/151714834-7532a3a9-60ad-4ca0-8dca-8ee8c69e8212.jpg)
 ## 5.3 Product Architecture
 
 ## 5.4 Function Cluster
