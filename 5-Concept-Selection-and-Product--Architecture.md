@@ -47,3 +47,37 @@
 ## 5.4 Function Cluster
 
 ## 5.5 Interaction between subsystems
+
+### Display unit
+
+|Display unit | Indication unit| Movement unit | Interfacing unit |
+|-------------|----------------|---------------|------------------|
+|Spatial||||
+|Material|||
+|Data|||
+
+### Indication unit
+
+|Indication unit| Display unit | Movement unit | Interfacing unit |
+|---------------|--------------|---------------|------------------|
+|Spatial||||
+|Material|||
+|Data|||
+
+### Movement unit 
+
+|Movement unit | Indication unit | Display unit | Interfacing unit |
+|--------------|-----------------|--------------|------------------|
+|Spatial||||
+|Material|||
+|Data|||
+
+### Interfacing unit
+
+|Interfacing unit | Movement unit | Display unit | Indication unit |
+|-----------------|---------------|--------------|------------------|
+|Spatial||||
+|Material|||
+|Data|||
+
+
