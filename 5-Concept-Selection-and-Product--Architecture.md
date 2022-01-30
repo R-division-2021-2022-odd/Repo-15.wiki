@@ -47,6 +47,11 @@
 ## 5.4 Function Cluster
 
 ![function cluster](https://user-images.githubusercontent.com/97235527/151696829-573796ee-e427-450a-bcc4-3ad9752aea10.jpeg)
+### SUB SYSTEMS IDENTIFIED
+1. Display System
+2. Indicating System
+3. Movement System
+4. Interfacing System
 
 ## 5.5 Interaction between subsystems
 
