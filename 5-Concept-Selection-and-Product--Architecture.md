@@ -59,32 +59,32 @@
 
 |Display unit | Indication unit| Movement unit | Interfacing unit |
 |-------------|----------------|---------------|------------------|
-|Spatial||||
-|Material|||
-|Data|||
+|Spatial| Yes | Yes | Yes |
+|Material| No | No | No|
+|Data| Yes | No | No |
 
 ### Indication unit
 
 |Indication unit| Display unit | Movement unit | Interfacing unit |
 |---------------|--------------|---------------|------------------|
-|Spatial||||
-|Material|||
-|Data|||
+|Spatial| Yes | Yes | Yes |
+|Material| No | No | No |
+|Data| Yes | No | No |
 
 ### Movement unit 
 
 |Movement unit | Indication unit | Display unit | Interfacing unit |
 |--------------|-----------------|--------------|------------------|
-|Spatial||||
-|Material|||
-|Data|||
+|Spatial| Yes | Yes | Yes |
+|Material| Yes | No | No |
+|Data| No | Yes | No |
 
 ### Interfacing unit
 
 |Interfacing unit | Movement unit | Display unit | Indication unit |
 |-----------------|---------------|--------------|------------------|
-|Spatial||||
-|Material|||
-|Data|||
+|Spatial| Yes | Yes | Yes |
+|Material| Yes | No | No |
+|Data| No | No | No |
 
 
