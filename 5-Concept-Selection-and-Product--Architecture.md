@@ -45,7 +45,7 @@
 ## 5.3 Product Architecture
 
 ![IMG_20220131_113059](https://user-images.githubusercontent.com/97235527/151748383-3c1ca053-d4c0-4a34-bc0f-6a036d78c4a8.jpg)
-Materials used
+## Materials used
 1.Cardboard(MDF Board)
 
 2.Joystick Module*2
