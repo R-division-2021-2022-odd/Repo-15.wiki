@@ -44,7 +44,27 @@
 ![design5](https://user-images.githubusercontent.com/97287202/151714834-7532a3a9-60ad-4ca0-8dca-8ee8c69e8212.jpg)
 ## 5.3 Product Architecture
 
-![IMG_20220131_113059](https://user-images.githubusercontent.com/97235527/151748610-110dd676-8edf-401e-82b9-1ec8d6e2971b.jpg)
+![IMG_20220131_113059](https://user-images.githubusercontent.com/97235527/151748383-3c1ca053-d4c0-4a34-bc0f-6a036d78c4a8.jpg)
+Materials used
+1.Cardboard(MDF Board)
+
+2.Joystick Module*2
+
+3.SG90 Servo Motor*4
+
+4.Arduino Uno
+
+5.Breadboard
+
+6.Nuts
+
+7.Nail pins
+
+8.Jumper wires
+
+9.Connecting wires
+
+10.Some cardboard pieces 
 
 ## 5.4 Function Cluster
 
