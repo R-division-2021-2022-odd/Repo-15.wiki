@@ -44,7 +44,7 @@
 ![design5](https://user-images.githubusercontent.com/97287202/151714834-7532a3a9-60ad-4ca0-8dca-8ee8c69e8212.jpg)
 ## 5.3 Product Architecture
 
-![IMG_20220131_113059](https://user-images.githubusercontent.com/97235527/151748383-3c1ca053-d4c0-4a34-bc0f-6a036d78c4a8.jpg)
+![IMG_20220131_113059](https://user-images.githubusercontent.com/97235527/151748610-110dd676-8edf-401e-82b9-1ec8d6e2971b.jpg)
 
 ## 5.4 Function Cluster
 
