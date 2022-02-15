@@ -1,15 +1,15 @@
 # PUGH CHART
 |s.no|objective|Weightage|Idea 1|Idea 2|Idea 3|Idea 4|Idea 5|
 |----|---------|---------|------|------|------|------|------|
-|1|Ease to use|9|DATUM|-|+|--|+|
-|2|Aesthetic|7|DATUM|++|+|+|+|
-|3|Cost|5|DATUM|+|--|++|+|
-|4|Safety|3|DATUM|-|0|++|0|
-|5|Use of standard parts(motors,sensors)|6|DATUM|+|+|-|-|
-|6|Entertaining|10|DATUM|0|0|0|0|
-|+ Total||||25|24|23|21|
-|- Total||||-12|-10|-24|-6|
-|Grand Total||||13|14|-1|15|
+|1|Ease to use|9|+|-|+|--|DATUM|
+|2|Aesthetic|7|++|++|+|+|DATUM|
+|3|Cost|5|+|+|--|++|DATUM|
+|4|Safety|3|+|-|0|++|DATUM|
+|5|Use of standard parts(motors,sensors)|6|+|+|+|-|DATUM|
+|6|Entertaining|10|-|0|0|0|DATUM|
+|+ Total|||37|25|24|23||
+|- Total|||-10|-12|-10|-24||
+|Grand Total|||27|13|14|-1||
 
 # 5.1 Justification of evaluation
 ## Idea 1
