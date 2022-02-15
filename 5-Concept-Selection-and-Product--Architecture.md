@@ -16,7 +16,7 @@
 * Ease to use(+):-easy and simple moving body part used
 * Aesthetic(+):-due to unique body design
 * cost(+):-no  expensive(screen,) parts used
-* Use of standard parts(motors,sensors)(+):-both motors and sensors are  used
+* Use of standard parts(motors,sensors)(++):-both motors and sensors are  used
 * safety(+):-enough safety
 
 
