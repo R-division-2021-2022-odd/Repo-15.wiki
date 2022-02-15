@@ -12,6 +12,12 @@
 |Grand Total||||13|14|-1|15|
 
 # 5.1 Justification of evaluation
+## Idea 1
+* Ease to use(+):-easy and simple moving body part used
+* Aesthetic(+):-due to unique body design
+* cost(+):-no  expensive(screen,) parts used
+* Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
+* safety(0):-same as datum
 ## Idea 2
 * Ease to use(-):-due to heavy/big moving part
 * Aesthetic(++):-due to unique body design
@@ -31,12 +37,7 @@
 * cost(++):-no  expensive(screen,motors) parts used
 * Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
 * safety(++):-as there is no circuits used
-## Idea 5
-* Ease to use(+):-easy and simple moving body part used
-* Aesthetic(+):-due to unique body design
-* cost(+):-no  expensive(screen,) parts used
-* Use of standard parts(motors,sensors)(-):-both motors and sensors are not used
-* safety(0):-same as datum
+
 
 **Entertainment factor of all the ideas are as same as datum because there is only change of the moving part in all the idea and the controlling part and the main objective of fun reamains the same.**
  
