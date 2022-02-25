@@ -44,7 +44,9 @@
 |S.no|Name of the parts|material with which the part is made|Description of the part|Quantity|Fabrication|cost|
 |----|-----------------|------------------------------------|-----------------------|--------|-----------|----|
 1|maze|foam sheet|3*3*3|1|cutting||
-2|outer cover|foam sheet|3.2*3.2*3.2|1|cutting and bending||
+2|outer cover|foam sheet|3.2x3.2x3.2|1|cutting and bending|
+
+
 
 
 
@@ -55,5 +57,5 @@
 4. Subsystem base
 |S.no|Name of the parts|material with which the part is made|Description of the part|Quantity|cost|
 |----|-----------------|------------------------------------|-----------------------|--------|----|
-1|Base|acrylic sheet|4.9*6.2*0.4|1||
-2|side holders|acrylic sheet|3*1.7*0.25|2||
+1|Base|acrylic sheet|4.9*6.2*0.4|1|
+2|side holders|acrylic sheet|3*1.7*0.25|2|
