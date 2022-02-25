@@ -9,3 +9,4 @@ DISPLAY
 
 ![image](https://user-images.githubusercontent.com/97630342/155265686-bea383ba-7768-4709-8508-be2415aea416.png)
 
+# 6.2 Flow chart
