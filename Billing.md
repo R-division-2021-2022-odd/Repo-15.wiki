@@ -81,7 +81,7 @@
 5|Alpha numeric LCD screen|LCD display module with blue black lightoperate with 5V DC|Size:20x4(4rows & 20charaters per row) ; Item weight:90g|1|
 6|Jumper wire|Lead free tin plated annealed copper wire|Cable lenght:about 20cm ; Size:30x8x2cm|5-10|
 7|Aurdino mega board|--|Board lenght:101.52mm ; Board width:53.3mm|1|
-|8|maze|foam sheet|3*3*3|1|cutting||
-|9|outer cover|foam sheet|3.2x3.2x3.2|1|cutting and bending|
+|8|maze|foam sheet|3*3*3|1||
+|9|outer cover|foam sheet|3.2x3.2x3.2|1||
 |10|Base|acrylic sheet|4.9*6.2*0.4|1|
 |11|side holders| acrylic sheet|3*1.7*0.25|2|
