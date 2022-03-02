@@ -1,4 +1,5 @@
 ## 3D MODEL
+![image](https://user-images.githubusercontent.com/97630342/156296408-072bbb38-469c-47b8-84ec-180d55939150.png)
 
 
 ## FLOWCHART
