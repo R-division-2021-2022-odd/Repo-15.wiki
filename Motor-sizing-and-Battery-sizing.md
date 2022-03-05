@@ -68,12 +68,12 @@ Final Torque = 10Nm
 WE NEED ADAPTOR FOR   -- MAJOR PARTS :-
 
 ADAPTOR SIZING TABLE :-
-|SL NO.|COMPONENTS|CAPACITY|QUANTITY|TOTAL CAPACITY|
-|------|----------|--------|--------|--------------|
-1|
-2|
-3|
-4|
+|SL NO.|COMPONENTS|QUANTITY|VOLTAGE|CURRENT|CURRENT X 1.2|
+|------|----------|--------|-------|-------|-------------|
+1|Arduino|1|5V|50mA|60mA|
+2|DC Motor|2|12V|300mA|720mA|
+3|IR Sensor|1|5V|40mA|48mA|
+4|LED|1|2V|20mA|24mA|
 ### STANDARD ADAPTOR SIZES IN MARKET :-
 |ADAPTOR VOLTAGE|CURRENT RATINGS|
 |---------------|---------------|
