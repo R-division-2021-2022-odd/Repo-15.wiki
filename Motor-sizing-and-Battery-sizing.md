@@ -52,17 +52,17 @@ F = µmg
 
 hence, by Observing the table we can see that the coefficient of friction = 0.4
 
-F = 
+F = 292.9N
 
 Torque = FD/2
 
-Diameter = 
+Diameter = 30cm
 
-Torque = 
+Torque = 6.6kg-cm
 
 Safety factor (FOS) = 1.5
 
-Final Torque = 
+Final Torque = 10Nm
 
 ## 2.) ADAPTER SIZING :-
 WE NEED ADAPTOR FOR   -- MAJOR PARTS :-
