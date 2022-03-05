@@ -27,9 +27,9 @@
 |13|Transistor - NPN BC337|--| used in low power audio applications,it can also switch loads upto 45V and 800mA hence also used as general purpose transistor.|1|5.00|
 |14|Buzzer|--|It is an audio signaling device|1|40.00|
 |15|Diode Rectifier - 1A 50V|--| used for reverse voltage protection|2|15.00|
-|16|Resistor|--|1kohm|1|2|
-|17|Resistor|--|10kohm|2|4|
-|18|Red LED light|--|--|1|3|
+|16|Resistor|--|1kohm|1|2.00|
+|17|Resistor|--|10kohm|2|4.00|
+|18|Red LED light|--|--|1|3.00|
 |19|IR sensor|--| electronic device that measures and detects infrared radiation in its surrounding environment|1|30.00|
 
 
