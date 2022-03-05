@@ -30,6 +30,7 @@
 |16|Resistor|--|1kohm|1|2|
 |17|Resistor|--|10kohm|2|4|
 |18|Red LED light|--|--|1|3|
+|19|IR sensor|--| electronic device that measures and detects infrared radiation in its surrounding environment|1|30.00|
 
 
 
