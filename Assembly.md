@@ -23,3 +23,12 @@
 |9|outer cover|foam sheet|3.2x3.2x3.2|1|220.00|
 |10|Base|acrylic sheet|4.9*6.2*0.4|1|195.00|
 |11|side holders| acrylic sheet|3*1.7*0.25|2|195.00|
+|12|N-Channel MOSF ET60V 30A|--| control voltage (aka gate voltage) that is compatible with any 3-5V microcontroller|2|10.00|
+|13|Transistor - NPN BC337|--| used in low power audio applications,it can also switch loads upto 45V and 800mA hence also used as general purpose transistor.|1|5.00|
+|14|Buzzer|--|It is an audio signaling device|1|40.00|
+|15|Diode Rectifier - 1A 50V|--| used for reverse voltage protection|2|15.00|
+|16|Resistor|--|resistors are used to reduce current flow, adjust signal levels (1kohm)|1|2|
+|17|Resistor|--|resistors are used to reduce current flow, adjust signal levels (10kohm)|1|2|
+
+
+
